@@ -6,6 +6,8 @@
 `invent-practical-software-web-60b1` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
 
 ## Üretilen Dosyalar
+- `README.md`
+- `app.py`
 - `core.py`
 
 ## Küme Ekip Rolleri (10-Node)
